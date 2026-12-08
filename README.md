@@ -6,9 +6,9 @@
 
 I am a Backend and DevOps Developer!
 
-- 🎓 I am currently persuing my 2<sup>nd</sup> Master's degree in Information Systems at Uppsala University.
+- 🎓 I am currently pursuing my 2<sup>nd</sup> Master's degree in Information Systems at Uppsala University.
 - 🔭 I’m working as a Software Engineer and contributing to the Backend and DevOps parts for building applications.
-- 🌱 Training to become a Product Enginner. Currently learning [<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django logo" title="Django" height="15" />][tech_tools_anchor].
+- 🌱 Training to become a Product Engineer. Currently learning [<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django logo" title="Django" height="15" />][tech_tools_anchor].
 - ⚡ In my free time I go on adventures and post videos on  [<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube logo" height="20" />](https://www.youtube.com/@vatsalunadkat) about my adventures.
 - 🔗 Feel free to connect with me on <a href="https://www.linkedin.com/in/vatsalunadkat/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" height="20"></a>.
 <!-- - 🥅 2023 Goals: Contribute to any one Open Source project -->
@@ -59,8 +59,6 @@ I am a Backend and DevOps Developer!
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/vatsalunadkat/vatsalunadkat/output/pacman-contribution-graph.svg">
 </picture>
 
-### (TESTING) Recent Activity
-   ![View Graph](view_graph.svg)
 
 <!-- 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vatsalunadkat&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
